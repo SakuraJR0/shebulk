@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>She Hulk Avcılar | Kadınlara Özel Spor Salonu</title>
-<meta name="description" content="She Hulk, Avcılar Gümüşpala'da kadınlara özel 500 metrekarelik fitness salonu. MultiSport kartları kabul edilir.">
-<meta name="theme-color" content="#12081c">
+<meta name="description" content="She Hulk, Avcılar Gümüşpala'da kadınlara özel 500 metrekarelik fitness salonu. Spinning, fitness ve MultiSport kabul.">
+<meta name="theme-color" content="#0d0614">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Bebas+Neue&display=swap" rel="stylesheet">
@@ -13,119 +13,150 @@
 {"@context":"https://schema.org","@type":"HealthClub","name":"She Hulk Kadınlara Özel Spor Salonu","telephone":"+90-543-164-04-04","address":{"@type":"PostalAddress","streetAddress":"Gümüşpala Mah. Manolya Sk. No:24/A","addressLocality":"Avcılar","addressRegion":"İstanbul","addressCountry":"TR"},"openingHours":["Mo-Sa 09:00-22:00"]}
 </script>
 <style>
-:root{--bg:#12081c;--card:rgba(255,255,255,.06);--line:rgba(255,255,255,.12);--pink:#ff3d9a;--violet:#8b3dff;--text:#fbf6ff;--muted:#c4b0d6}
+:root{--bg:#0d0614;--card:rgba(255,255,255,.055);--line:rgba(255,255,255,.12);--green:#7dff2e;--violet:#9b3dff;--text:#fbf6ff;--muted:#c2b3d3}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{font-family:'Poppins',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;overflow-x:hidden}
-.container{max-width:1080px;margin:0 auto;padding:0 22px}
-
-/* Arka plan: hareketli ışık huzmeleri. Gerçek fotoğraf için .bg-photo satırındaki adresi değiştirin. */
-.bg{position:fixed;inset:0;z-index:-1;background:radial-gradient(circle at 15% 20%,rgba(255,61,154,.35),transparent 45%),radial-gradient(circle at 85% 30%,rgba(139,61,255,.4),transparent 50%),radial-gradient(circle at 50% 100%,rgba(255,61,154,.25),transparent 55%),var(--bg)}
-.bg-photo{position:absolute;inset:0;background-size:cover;background-position:center;opacity:.28;mix-blend-mode:luminosity;/* background-image:url('foto.jpg'); */}
-.bg::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,transparent 0 120px,rgba(255,255,255,.025) 120px 122px);animation:slide 18s linear infinite}
-@keyframes slide{to{transform:translateX(244px)}}
+.container{max-width:1100px;margin:0 auto;padding:0 22px}
+img{max-width:100%;display:block}
 
 /* Üst menü */
-header{position:sticky;top:0;z-index:20;backdrop-filter:blur(14px);background:rgba(18,8,28,.65);border-bottom:1px solid var(--line)}
-header .container{display:flex;justify-content:space-between;align-items:center;height:68px}
+header{position:sticky;top:0;z-index:30;backdrop-filter:blur(14px);background:rgba(13,6,20,.72);border-bottom:1px solid var(--line)}
+header .container{display:flex;justify-content:space-between;align-items:center;height:70px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--text)}
-.mark{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,var(--pink),var(--violet));display:grid;place-items:center;box-shadow:0 6px 22px rgba(255,61,154,.45)}
-.mark svg{width:22px;height:22px;fill:#fff}
+.brand img{height:44px;width:auto;border-radius:8px}
 .brand b{font-family:'Bebas Neue',sans-serif;font-size:1.7rem;letter-spacing:2px;line-height:1}
-.brand b i{font-style:normal;background:linear-gradient(90deg,var(--pink),#ffb3d9);-webkit-background-clip:text;background-clip:text;color:transparent}
+.brand b i{font-style:normal;color:var(--green)}
 nav{display:flex;gap:26px}
 nav a{color:var(--muted);text-decoration:none;font-weight:500;font-size:.95rem;transition:color .2s}
-nav a:hover{color:#fff}
-.btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:700;padding:13px 26px;border-radius:999px;color:#fff;background:linear-gradient(135deg,var(--pink),var(--violet));box-shadow:0 10px 30px rgba(255,61,154,.35);transition:transform .2s,box-shadow .2s}
-.btn:hover{transform:translateY(-2px);box-shadow:0 14px 38px rgba(255,61,154,.5)}
-.btn.ghost{background:transparent;border:2px solid var(--line);box-shadow:none}
-.btn.ghost:hover{border-color:var(--pink)}
-.btn.small{padding:9px 20px;font-size:.9rem}
+nav a:hover{color:var(--green)}
+.btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:700;padding:14px 28px;border-radius:999px;color:#0d0614;background:linear-gradient(135deg,var(--green),#c6ff6b);box-shadow:0 10px 30px rgba(125,255,46,.28);transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 38px rgba(125,255,46,.45)}
+.btn.ghost{background:transparent;color:var(--text);border:2px solid var(--line);box-shadow:none}
+.btn.ghost:hover{border-color:var(--violet)}
+.btn.small{padding:10px 22px;font-size:.9rem}
 
-/* Ana bölüm */
-.hero{padding:96px 0 70px;text-align:center}
-.pill{display:inline-block;padding:7px 18px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--muted);font-size:.85rem;margin-bottom:22px;letter-spacing:.4px}
-.pill em{font-style:normal;color:var(--pink);font-weight:700}
-.hero h1{font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:clamp(3rem,10vw,6.4rem);line-height:.98;letter-spacing:2px;margin-bottom:20px}
-.hero h1 span{background:linear-gradient(90deg,var(--pink),#ffb3d9 60%,var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero p{max-width:620px;margin:0 auto 32px;color:var(--muted);font-size:1.12rem}
+/* Ana bölüm: salon fotoğrafı arka planda */
+.hero{position:relative;padding:110px 0 80px;text-align:center;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:url('salon1.jpg') center/cover no-repeat;opacity:.35;z-index:-2}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 20% 15%,rgba(155,61,255,.45),transparent 50%),radial-gradient(circle at 85% 80%,rgba(125,255,46,.18),transparent 50%),linear-gradient(180deg,rgba(13,6,20,.55),var(--bg));z-index:-1}
+.pill{display:inline-block;padding:8px 20px;border-radius:999px;border:1px solid var(--line);background:rgba(13,6,20,.5);color:var(--muted);font-size:.85rem;margin-bottom:24px;letter-spacing:.4px}
+.pill em{font-style:normal;color:var(--green);font-weight:700}
+.hero h1{font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:clamp(3.2rem,11vw,7rem);line-height:.96;letter-spacing:2px;margin-bottom:22px}
+.hero h1 span{background:linear-gradient(90deg,var(--green),#d8ff9e 55%,var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{max-width:640px;margin:0 auto 34px;color:var(--muted);font-size:1.12rem}
 .actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:56px}
-.stat{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;backdrop-filter:blur(8px)}
-.stat b{display:block;font-family:'Bebas Neue',sans-serif;font-size:2.2rem;letter-spacing:1px;color:var(--pink);line-height:1.1}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:60px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;backdrop-filter:blur(10px)}
+.stat b{display:block;font-family:'Bebas Neue',sans-serif;font-size:2.3rem;letter-spacing:1px;color:var(--green);line-height:1.1}
 .stat span{color:var(--muted);font-size:.9rem}
 
+/* Kampanya şeridi */
+.promo{background:linear-gradient(90deg,var(--violet),#5b1fb8);padding:16px 0;text-align:center;font-weight:700;letter-spacing:.3px}
+.promo b{color:var(--green)}
+
 /* Bölümler */
-section{padding:60px 0}
-.eyebrow{color:var(--pink);font-weight:700;letter-spacing:3px;font-size:.78rem;text-transform:uppercase;margin-bottom:8px}
-h2{font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:clamp(2rem,5vw,3rem);letter-spacing:1.5px;margin-bottom:28px}
+section{padding:64px 0}
+.eyebrow{color:var(--green);font-weight:700;letter-spacing:3px;font-size:.78rem;text-transform:uppercase;margin-bottom:8px}
+h2{font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:clamp(2.1rem,5vw,3.2rem);letter-spacing:1.5px;margin-bottom:30px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px;backdrop-filter:blur(8px);transition:transform .25s,border-color .25s}
-.card:hover{transform:translateY(-5px);border-color:rgba(255,61,154,.5)}
-.card .ico{width:46px;height:46px;border-radius:14px;background:linear-gradient(135deg,rgba(255,61,154,.25),rgba(139,61,255,.25));display:grid;place-items:center;font-size:1.4rem;margin-bottom:14px}
+.card:hover{transform:translateY(-5px);border-color:rgba(125,255,46,.55)}
+.card .ico{width:48px;height:48px;border-radius:14px;background:linear-gradient(135deg,rgba(125,255,46,.2),rgba(155,61,255,.25));display:grid;place-items:center;font-size:1.4rem;margin-bottom:14px}
 .card h3{font-size:1.1rem;margin-bottom:6px}
 .card p{color:var(--muted);font-size:.96rem}
-.todo{color:#ffd27a;font-weight:600}
-.price{font-family:'Bebas Neue',sans-serif;font-size:2.4rem;color:var(--pink);letter-spacing:1px}
+
+/* Galeri */
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.gallery figure{position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line);aspect-ratio:4/5}
+.gallery img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.gallery figure:hover img{transform:scale(1.06)}
+.gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 18px 16px;background:linear-gradient(180deg,transparent,rgba(13,6,20,.9));font-weight:600}
+
+/* Fiyatlar */
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;align-items:stretch}
+.plan{position:relative;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:30px 26px;display:flex;flex-direction:column}
+.plan.best{border-color:var(--green);background:linear-gradient(180deg,rgba(125,255,46,.1),var(--card))}
+.plan .tag{position:absolute;top:-13px;right:22px;background:var(--green);color:#0d0614;font-size:.75rem;font-weight:800;padding:5px 14px;border-radius:999px}
+.plan h3{font-size:1.1rem;margin-bottom:10px}
+.price{font-family:'Bebas Neue',sans-serif;font-size:3rem;letter-spacing:1px;color:var(--green);line-height:1}
+.price small{font-family:'Poppins',sans-serif;font-size:.9rem;color:var(--muted);letter-spacing:0}
+.plan ul{list-style:none;margin:18px 0 24px;color:var(--muted);font-size:.95rem;flex:1}
+.plan li{padding:5px 0}
+.plan li::before{content:"✓ ";color:var(--green);font-weight:800}
+.note{margin-top:18px;color:var(--muted);font-size:.85rem}
+
 .hours{width:100%;border-collapse:collapse}
-.hours td{padding:7px 0;border-bottom:1px solid var(--line);color:var(--muted)}
+.hours td{padding:8px 0;border-bottom:1px solid var(--line);color:var(--muted)}
 .hours td:last-child{text-align:right;color:var(--text);font-weight:600}
-.link{color:var(--pink);text-decoration:none;font-weight:600}
-.cta{margin:20px 0 70px;text-align:center;background:linear-gradient(135deg,rgba(255,61,154,.22),rgba(139,61,255,.25));border:1px solid var(--line);border-radius:28px;padding:54px 24px}
+.link{color:var(--green);text-decoration:none;font-weight:600}
+.cta{margin:10px 0 70px;text-align:center;background:linear-gradient(135deg,rgba(155,61,255,.3),rgba(125,255,46,.12));border:1px solid var(--line);border-radius:28px;padding:58px 24px}
 .cta h2{margin-bottom:12px}
-.cta p{color:var(--muted);margin-bottom:26px}
+.cta p{color:var(--muted);margin-bottom:28px}
 footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);text-align:center;font-size:.88rem}
-@media(max-width:720px){nav{display:none}.hero{padding-top:64px}}
+@media(max-width:720px){nav{display:none}.hero{padding-top:70px}}
 </style>
 </head>
 <body>
-<div class="bg"><div class="bg-photo"></div></div>
 
 <header><div class="container">
 <a class="brand" href="#top">
-<span class="mark"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h6l-1 8 9-12h-6z"/></svg></span>
-<b>SHE <i>HULK</i></b>
+<img src="logo.png" alt="She Hulk logo" onerror="this.style.display='none'">
+<b>SHE<i>HULK</i></b>
 </a>
-<nav><a href="#hizmetler">Hizmetler</a><a href="#uyelik">Üyelik</a><a href="#iletisim">İletişim</a></nav>
+<nav><a href="#hizmetler">Hizmetler</a><a href="#salon">Salonumuz</a><a href="#uyelik">Üyelik</a><a href="#iletisim">İletişim</a></nav>
 <a class="btn small" href="tel:+905431640404">Hemen Ara</a>
 </div></header>
 
 <main id="top">
 <section class="hero"><div class="container">
-<span class="pill"><em>Avcılar</em> · Sadece kadınlara özel</span>
+<span class="pill"><em>Avcılar</em> · Sadece kadınlara özel spor salonu</span>
 <h1>Güçlen. Rahat et.<br><span>Kendin ol.</span></h1>
-<p>Gümüşpala'da 500 metrekarelik, yalnızca kadınlara ayrılmış fitness salonunda rahat ve güvenli bir ortamda antrenman yapın.</p>
+<p>Gümüşpala'da 500 metrekarelik, yalnızca kadınlara ayrılmış salonda fitness ve spinning ile hedefine rahatça ulaş.</p>
 <div class="actions">
 <a class="btn" href="https://wa.me/905431640404?text=Merhaba%2C%20salonunuz%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum.">WhatsApp ile yazın</a>
 <a class="btn ghost" href="tel:+905431640404">0543 164 04 04</a>
 </div>
 <div class="stats">
 <div class="stat"><b>500 m²</b><span>Antrenman alanı</span></div>
-<div class="stat"><b>6 / 7</b><span>Haftada açık gün</span></div>
+<div class="stat"><b>%100</b><span>Kadınlara özel</span></div>
 <div class="stat"><b>09-22</b><span>Çalışma saatleri</span></div>
 <div class="stat"><b>MultiSport</b><span>Kartlar kabul edilir</span></div>
 </div>
 </div></section>
 
+<div class="promo">Güncel kampanya: Tüm üyeliklerde <b>%30'a varan indirim</b>. Güncel tarihleri salondan öğrenin.</div>
+
 <section id="hizmetler"><div class="container">
 <div class="eyebrow">Hizmetler</div>
 <h2>Neler sunuyoruz</h2>
 <div class="grid">
-<div class="card"><div class="ico">🏋️</div><h3>Fitness alanı</h3><p>Kadınlara özel, 500 metrekarelik geniş fitness ve gym alanı.</p></div>
+<div class="card"><div class="ico">🏋️</div><h3>Fitness alanı</h3><p>Plaka yüklemeli ve kablolu istasyonlarla donatılmış geniş antrenman alanı.</p></div>
+<div class="card"><div class="ico">🚴</div><h3>Spinning</h3><p>Işıklı, aynalı stüdyoda grup bisiklet dersleri.</p></div>
 <div class="card"><div class="ico">💳</div><h3>MultiSport kabul</h3><p>MultiSport Classic ve Plus kartlarıyla gelebilirsiniz.</p></div>
-<div class="card"><div class="ico">🧘</div><h3>Grup dersleri</h3><p class="todo">[DOLDUR: grup dersleri var mı, hangileri]</p></div>
-<div class="card"><div class="ico">⭐</div><h3>Eğitmen desteği</h3><p class="todo">[DOLDUR: personal trainer var mı]</p></div>
+<div class="card"><div class="ico">⭐</div><h3>Eğitmen desteği</h3><p>Hedefinize uygun program için eğitmenlerimizle görüşün.</p></div>
+</div>
+</div></section>
+
+<section id="salon"><div class="container">
+<div class="eyebrow">Salonumuz</div>
+<h2>İçeriden bir bakış</h2>
+<div class="gallery">
+<figure><img src="salon1.jpg" alt="Fitness alanı" loading="lazy"><figcaption>Fitness alanı</figcaption></figure>
+<figure><img src="salon2.jpg" alt="Serbest ağırlık bölümü" loading="lazy"><figcaption>Serbest ağırlık bölümü</figcaption></figure>
+<figure><img src="salon3.jpg" alt="Spinning stüdyosu" loading="lazy"><figcaption>Spinning stüdyosu</figcaption></figure>
 </div>
 </div></section>
 
 <section id="uyelik"><div class="container">
 <div class="eyebrow">Üyelik</div>
 <h2>Paketler</h2>
-<div class="grid">
-<div class="card"><h3>Aylık</h3><div class="price todo">[DOLDUR: fiyat]</div></div>
-<div class="card"><h3>3 aylık</h3><div class="price todo">[DOLDUR: fiyat]</div></div>
-<div class="card"><h3>Yıllık</h3><div class="price todo">[DOLDUR: fiyat]</div></div>
+<div class="plans">
+<div class="plan"><h3>Aylık</h3><div class="price">₺900 <small>/ ay</small></div><ul><li>Fitness alanı kullanımı</li><li>Kadınlara özel ortam</li><li>Taahhüt yok</li></ul><a class="btn ghost" href="https://wa.me/905431640404?text=Merhaba%2C%20ayl%C4%B1k%20%C3%BCyelik%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum.">Bilgi al</a></div>
+<div class="plan best"><span class="tag">En çok tercih edilen</span><h3>3 aylık</h3><div class="price">₺750 <small>/ ay</small></div><ul><li>Fitness ve spinning</li><li>Aylık ppakete göre avantajlı</li><li>Eğitmen desteği</li></ul><a class="btn" href="https://wa.me/905431640404?text=Merhaba%2C%203%20ayl%C4%B1k%20%C3%BCyelik%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum.">Bilgi al</a></div>
+<div class="plan"><h3>Yıllık</h3><div class="price">₺550 <small>/ ay</small></div><ul><li>Tüm alanlar ve dersler</li><li>En düşük aylık maliyet</li><li>Öncelikli randevu</li></ul><a class="btn ghost" href="https://wa.me/905431640404?text=Merhaba%2C%20y%C4%B1ll%C4%B1k%20%C3%BCyelik%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum.">Bilgi al</a></div>
 </div>
+<p class="note">Fiyatlar örnektir, güncel ücretler için salonla iletişime geçin.</p>
 </div></section>
 
 <section id="iletisim"><div class="container">
